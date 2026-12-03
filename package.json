@@ -1,0 +1,22 @@
+{
+  "name": "aathiaa-venture-solutions-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AATHIAA VENTURE SOLUTIONS — Company Portfolio & Quote Request Platform",
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "scripts": {
+    "dev": "node server.js --dev",
+    "build": "vite build",
+    "start": "node server.js",
+    "preview": "npm run build && npm start"
+  },
+  "dependencies": {
+    "@oddbird/popover-polyfill": "^0.5.0",
+    "express": "^4.21.2",
+    "nodemailer": "^10.6.2",
+    "vite": "^6.2.0"
+  }
+}
