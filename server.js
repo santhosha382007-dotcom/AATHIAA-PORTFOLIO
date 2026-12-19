@@ -31,8 +31,8 @@ const ALLOWED_SERVICES = new Set([
   'Business Automation',
   'E-commerce',
   'Software / Prototype Development',
-  'Launch Package (₹4,999)',
-  'Elevate Package (₹12,999)',
+  'Launch Package (₹6,999)',
+  'Elevate Package (₹17,999)',
   'Enterprise Custom',
   'General Consultation'
 ]);

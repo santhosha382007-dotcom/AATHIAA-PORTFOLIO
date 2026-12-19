@@ -174,7 +174,7 @@ export const PROJECTS = [
 
 export const GROUP_PHOTO = {
   title: 'Five-member group portrait',
-  caption: 'AATHIAA VENTURE SOLUTIONS — Santhosh, Maanshi, Kavin Kumar, Vijai Anand, and Pavithra.',
+  caption: 'AATHIAA VENTURE SOLUTIONS — Santhosh, Maanshi, Vijai Anand, Kavin Kumar, and Pavithra.',
   alt: 'Five-member group portrait of AATHIAA VENTURE SOLUTIONS: Vijai Anand, Maanshi, Santhosh, Pavithra, and Kavin Kumar in tailored black blazers against a dark crimson and gold atmospheric backdrop.',
   webp: '/assets/team/group-team.webp',
   jpg: '/assets/team/group-team.jpg',
@@ -189,8 +189,8 @@ export const TEAM_MEMBERS = [
     id: 'santhosh',
     name: 'Santhosh',
     title: 'Founder and CEO',
-    bio: 'Directs overall technology strategy, end-to-end system architecture, and core engineering initiatives, designing scalable, resilient, and high-performance digital foundations.',
-    keyFocus: ['System Architecture', 'Core Engineering', 'Scalable Platforms'],
+    bio: 'Leads company vision, business strategy, and end-to-end technology direction, aligning client goals with scalable, resilient, and high-impact digital solutions.',
+    keyFocus: ['Leadership & Vision', 'Business Strategy', 'System Architecture'],
     webp: '/assets/team/santhosh.webp',
     jpg: '/assets/team/santhosh.jpg',
     alt: 'Portrait of Santhosh, Founder and CEO at AATHIAA VENTURE SOLUTIONS',
@@ -202,8 +202,8 @@ export const TEAM_MEMBERS = [
     id: 'maanshi',
     name: 'Maanshi',
     title: 'Managing Director',
-    bio: 'Drives strategic project planning, operational roadmapping, and agile execution to align team milestones and ensure timely, high-quality deliverables.',
-    keyFocus: ['Team Management', 'Project Planning', 'Execution & Operations'],
+    bio: 'Oversees organizational operations, strategic project planning, and cross-team execution to drive milestones and ensure consistent, high-quality delivery.',
+    keyFocus: ['Operations Leadership', 'Project Planning', 'Execution & Delivery'],
     webp: '/assets/team/maanshi.webp',
     jpg: '/assets/team/maanshi.jpg',
     alt: 'Portrait of Maanshi, Managing Director at AATHIAA VENTURE SOLUTIONS',
@@ -212,6 +212,19 @@ export const TEAM_MEMBERS = [
   },
   {
     order: 3,
+    id: 'vijai-anand',
+    name: 'Vijai Anand',
+    title: 'HR (Human Resource)',
+    bio: 'Manages talent acquisition, onboarding, and people operations, fostering a collaborative team culture and aligning human capital with organizational goals.',
+    keyFocus: ['Talent Acquisition', 'People Operations', 'Team Culture & Growth'],
+    webp: '/assets/team/vijai-anand.webp',
+    jpg: '/assets/team/vijai-anand.jpg',
+    alt: 'Portrait of Vijai Anand, HR (Human Resource) at AATHIAA VENTURE SOLUTIONS',
+    width: 800,
+    height: 960
+  },
+  {
+    order: 4,
     id: 'kavin-kumar',
     name: 'Kavin Kumar',
     title: 'Lead Software Architect (Head of Engineering & Cloud)',
@@ -220,19 +233,6 @@ export const TEAM_MEMBERS = [
     webp: '/assets/team/kavin-kumar.webp',
     jpg: '/assets/team/kavin-kumar.jpg',
     alt: 'Portrait of Kavin Kumar, Lead Software Architect (Head of Engineering & Cloud) at AATHIAA VENTURE SOLUTIONS',
-    width: 800,
-    height: 960
-  },
-  {
-    order: 4,
-    id: 'vijai-anand',
-    name: 'Vijai Anand',
-    title: 'IoT & Systems',
-    bio: 'Architects connected IoT solutions, smart hardware integration, and robust embedded systems, bridging physical devices with intelligent, real-time software infrastructure.',
-    keyFocus: ['IoT Architecture', 'Embedded Systems', 'Hardware Integration'],
-    webp: '/assets/team/vijai-anand.webp',
-    jpg: '/assets/team/vijai-anand.jpg',
-    alt: 'Portrait of Vijai Anand, IoT & Systems at AATHIAA VENTURE SOLUTIONS',
     width: 800,
     height: 960
   },
@@ -279,7 +279,7 @@ export const PACKAGES = [
     id: 'launch',
     name: 'Launch',
     badge: 'Starter Presence',
-    price: '₹4,999',
+    price: '₹6,999',
     priceNote: 'Reference base price (landing page tier) — confirmed against final scope before kickoff.',
     summary: 'Focused single-page landing site built for fast launch, clear messaging, and verified quote capture.',
     recommended: false,
@@ -300,7 +300,7 @@ export const PACKAGES = [
     id: 'elevate',
     name: 'Elevate',
     badge: 'Growth Standard',
-    price: '₹12,999',
+    price: '₹17,999',
     priceNote: 'Reference base price (business website tier) — confirmed against final scope before kickoff.',
     summary: 'Complete multi-section business website engineered for credibility, service clarity, and conversion.',
     recommended: true,
@@ -342,8 +342,8 @@ export const PACKAGES = [
 
 export const SERVICE_RATES = [
   {
-    service: 'Landing Page',
-    rate: '₹4,999',
+    service: 'Landing Page Development',
+    rate: '₹6,999',
     scope: 'Single conversion-focused page, responsive layout, quote form, basic SEO',
     revisions: '2 rounds',
     content: 'Client-provided copy & assets',
@@ -356,8 +356,8 @@ export const SERVICE_RATES = [
     exclusions: 'Multi-page routing, CMS, paid licenses'
   },
   {
-    service: 'Portfolio Website',
-    rate: '₹5,999',
+    service: 'Portfolio Website Development',
+    rate: '₹8,999',
     scope: 'Showcase sections, project cards, team/bio layout, responsive gallery, contact form',
     revisions: '2 rounds',
     content: 'Client-provided bio, projects & photos',
@@ -370,8 +370,8 @@ export const SERVICE_RATES = [
     exclusions: 'Custom backend admin, paid plugins'
   },
   {
-    service: 'AI Integration',
-    rate: '₹9,999',
+    service: 'AI Integration & Solutions',
+    rate: '₹14,999',
     scope: 'Focused AI assistant, workflow summarization, or prompt-backed endpoint with server-side key safety',
     revisions: '2 tuning rounds',
     content: 'Client knowledge docs & sample cases',
@@ -384,8 +384,8 @@ export const SERVICE_RATES = [
     exclusions: 'LLM token billing, custom model training'
   },
   {
-    service: 'Business Website',
-    rate: '₹12,999',
+    service: 'Business Website Development',
+    rate: '₹17,999',
     scope: 'Up to 5 pages/sections, service & pricing matrices, FAQ accordion, quote endpoint, SEO & sitemap',
     revisions: '3 rounds',
     content: 'Client business assets & verified info',
@@ -398,8 +398,8 @@ export const SERVICE_RATES = [
     exclusions: 'E-commerce cart, custom portals'
   },
   {
-    service: 'E-commerce',
-    rate: '₹19,999',
+    service: 'E-commerce Website Development',
+    rate: '₹29,999',
     scope: 'Product catalogue, cart & checkout integration, order workflow & enquiry notifications',
     revisions: '3 rounds',
     content: 'Client SKU catalogue, pricing & policies',
@@ -412,8 +412,8 @@ export const SERVICE_RATES = [
     exclusions: 'Gateway MDR fees, ERP sync, bulk SKU entry'
   },
   {
-    service: 'Web Application',
-    rate: '₹24,999',
+    service: 'Custom Web Application Development',
+    rate: '₹39,999',
     scope: 'Custom portal/dashboard, role flows, persistent backend API & structured validation',
     revisions: '3 milestone reviews',
     content: 'Joint functional spec & test data',
@@ -426,8 +426,8 @@ export const SERVICE_RATES = [
     exclusions: 'Cloud server bills, native mobile apps'
   },
   {
-    service: 'Custom Automation',
-    rate: 'By Quotation',
+    service: 'Custom Business Automation',
+    rate: '₹29,999 onwards',
     scope: 'Bespoke workflow pipelines, IoT/embedded PoCs, CRM sync & multi-system automation',
     revisions: 'Per agreed SOW',
     content: 'Client workflow audit & API credentials',
@@ -452,7 +452,7 @@ export const FAQS = [
     id: 'faq-cost',
     question: 'How is the cost calculated?',
     answer:
-      'Pricing reflects the technical scope, number of views or modules, third-party integrations (such as payment gateways, AI APIs, or CRM webhooks), custom backend complexity, and testing requirements. Reference tiers start from ₹4,999 for a Launch landing page and ₹12,999 for an Elevate business website, while custom web apps and automations are quoted transparently after Discovery.'
+      'Pricing reflects the technical scope, number of views or modules, third-party integrations (such as payment gateways, AI APIs, or CRM webhooks), custom backend complexity, and testing requirements. Reference tiers start from ₹6,999 for a Launch landing page and ₹17,999 for an Elevate business website, while custom web apps and automations are quoted transparently after Discovery.'
   },
   {
     id: 'faq-domain-hosting',
